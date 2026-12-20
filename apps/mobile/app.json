@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Mat Club Demo",
+    "slug": "mat-club-local-demo",
+    "version": "0.1.0",
+    "android": { "package": "org.example.matclubdemo" },
+    "ios": { "bundleIdentifier": "org.example.matclubdemo" },
+    "plugins": ["expo-sqlite", "expo-notifications"],
+    "updates": { "enabled": false }
+  }
+}

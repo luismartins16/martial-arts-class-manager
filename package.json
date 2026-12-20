@@ -1,0 +1,19 @@
+{
+  "name": "martial-arts-class-manager",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/mobile",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=24.11"
+  },
+  "scripts": {
+    "demo": "npm run dev -w mat-demo-web",
+    "mobile": "npm start -w mat-demo-mobile",
+    "check": "npm run check -w mat-demo-mobile && npm run build -w mat-demo-web",
+    "bundle": "npm run bundle -w mat-demo-mobile",
+    "test": "npm test -w mat-demo-mobile"
+  }
+}
